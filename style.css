@@ -1,0 +1,33 @@
+body {
+  margin: 2rem;
+  color: #24292f;
+  background: #ffffff;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+#load-status {
+  color: #57606a;
+}
+
+#starred {
+  padding: 0;
+  list-style: none;
+}
+
+#starred li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #d8dee4;
+}
+
+#starred a {
+  color: #0969da;
+}
